@@ -1,7 +1,11 @@
 ## Hi there 👋
 
 ## About me
+💻 Full Stack Developer with 3+ years of experience delivering scalable applications that improve digital services and user experiences. At the Municipality of Neuquén, I helped modernize online procedures for 12,000+ citizens annually, boosting accessibility by 20% and performance by 30%.
 
+Skilled in React (frontend) and PHP/Node.js (backend), I enjoy building solutions that are not only technically solid but also meaningful for end users. I have a proven record of leading small teams, collaborating with cross-functional stakeholders, and delivering products that align with business goals.
+
+I’m passionate about using technology to solve real-world problems and continuously improving my craft to bring value to both companies and communities.
 ```typescript
 const Santi = {
   role: "Full Stack Developer",
@@ -9,6 +13,8 @@ const Santi = {
   passion: "Build startups MVP´s and learn about software development"
 };
 ```
+
+
 ## Tech Stack
 ### Frontend & UI
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
