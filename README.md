@@ -1,11 +1,18 @@
 ## Hi there 👋
 
 ## About me
-💻 Full Stack Developer with 3+ years of experience delivering scalable applications that improve digital services and user experiences. At the Municipality of Neuquén, I helped modernize online procedures for 12,000+ citizens annually, boosting accessibility by 20% and performance by 30%.
 
-Skilled in React (frontend) and PHP/Node.js (backend), I enjoy building solutions that are not only technically solid but also meaningful for end users. I have a proven record of leading small teams, collaborating with cross-functional stakeholders, and delivering products that align with business goals.
+💻 I'm a Full-Stack Software Engineer with 5 years of experience designing and building scalable web applications using Node.js and React. Strong background in system design, distributed systems, and performance optimization, with experience developing production platforms used by thousands of users. Comfortable analyzing complex systems, refactoring codebases, and applying engineering best practices across the full development lifecycle.
 
-I’m passionate about using technology to solve real-world problems and continuously improving my craft to bring value to both companies and communities.
+I specialize in building robust, user-centered digital products that are scalable, maintainable, and aligned with business objectives. I have experience leading small teams, collaborating with cross-functional stakeholders, and delivering solutions that generate measurable impact.
+
+I’m driven by solving real-world problems, optimizing processes, and continuously refining my skills to create meaningful value for organizations and communities.
+
+Top skills:
+
+React.js • Node.js • TypeScript • SQL • JavaScript
+
+
 ```typescript
 const Santi = {
   role: "Full Stack Developer",
@@ -25,6 +32,7 @@ const Santi = {
 
 ### Backend
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Nest.js](https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/laravel-%23111110?style=for-the-badge&logo=laravel)
 
 ### Database & Backend-as-a-Service
