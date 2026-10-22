@@ -10,7 +10,7 @@ I’m driven by solving real-world problems, optimizing processes, and continuou
 
 Top skills:
 
-React.js • Node.js • TypeScript • SQL • JavaScript
+React.js • Node.js • TypeScript • SQL • JavaScript • Python 
 
 
 ```typescript
@@ -23,6 +23,17 @@ const Santi = {
 
 
 ## Tech Stack
+
+### Languajes
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 ### Frontend & UI
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -36,6 +47,7 @@ const Santi = {
 ![tRPC](https://img.shields.io/badge/tRPC-2596BE?style=for-the-badge&logo=trpc&logoColor=white)
 ![Nest.js](https://img.shields.io/badge/nestjs-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/laravel-%23111110?style=for-the-badge&logo=laravel)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 
 ### Database & Backend-as-a-Service
@@ -46,5 +58,5 @@ const Santi = {
 ### My Languages and Tools:
 
 <p >
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,nextjs,react,trpc,nestjs,expressjs,laravel,astro,figma,git,github,nodejs,mysql,postgres,postman,tailwind,bootstrap,vscode,vercel,vite,supabase,styledcomponents,sass,wordpress,regex,prisma,powershell,bash,linux,planetscale,md,firebase,express,emotion,npm,pnpm"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python, nextjs,react,trpc,nestjs,fastapi,expressjs,laravel,astro,figma,git,github,nodejs,mysql,postgres,postman,tailwind,bootstrap,vscode,vercel,vite,supabase,styledcomponents,sass,wordpress,regex,prisma,powershell,bash,linux,planetscale,md,firebase,express,emotion,npm,pnpm"/>
 </p>
