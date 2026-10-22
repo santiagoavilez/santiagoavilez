@@ -58,5 +58,5 @@ const Santi = {
 ### My Languages and Tools:
 
 <p >
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,nextjs,react,trpc,nestjs,fastapi,expressjs,laravel,astro,figma,git,github,nodejs,mysql,postgres,postman,tailwind,bootstrap,vscode,vercel,vite,supabase,styledcomponents,sass,wordpress,regex,prisma,powershell,bash,linux,planetscale,md,firebase,express,emotion,npm,pnpm"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,nextjs,react,nestjs,fastapi,expressjs,laravel,astro,figma,git,github,nodejs,mysql,postgres,postman,tailwind,bootstrap,vscode,vercel,vite,supabase,styledcomponents,sass,wordpress,regex,prisma,powershell,bash,linux,planetscale,md,firebase,express,emotion,npm,pnpm"/>
 </p>
